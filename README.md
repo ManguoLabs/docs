@@ -1,2 +1,18 @@
-# docs
-ManguoLabs documentation for XBoard, V2Board, installation, and frequently asked questions.
+# ManguoLabs Documentation
+
+## 项目介绍
+ManguoLabs 的公开技术文档中心，集中维护 XBoard、V2Board、安装指南和常见问题。
+
+## 用途
+- 统一组织产品与技术文档
+- 提供安装、配置和排错指引
+- 沉淀可公开检索的知识内容
+
+## 当前状态
+基础目录已初始化，正文内容待整理和审核。
+
+## 后续规划
+- 建立统一的文档结构和写作规范
+- 补充 XBoard 与 V2Board 专题
+- 完善安装指南和 FAQ
+- 评估文档站生成与发布方案
